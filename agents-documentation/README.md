@@ -33,4 +33,9 @@ anyone new. Commela builds the credits in the repo's root README from this
 list, so keep it accurate and don't remove past contributors.
 
 - Claude (consultant): onboarding setup and coordination
-- Pshelly: PowerShell expert; onboarding plan
+- Pshelly: PowerShell expert; onboarding plan; code review and merge design (2026-12-05)
+- Linny: compared the script with the live AD VMs (2026-12-05)
+- Dinny: boot-order and operator-experience review (2026-12-05)
+- Commela: documentation and comment review (2026-12-05)
+- Lawra: licensing and deprecation review (2026-12-05)
+- Contesta: confirmed there are no tests (2026-12-05)
