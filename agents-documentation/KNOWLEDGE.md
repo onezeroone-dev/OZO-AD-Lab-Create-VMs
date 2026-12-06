@@ -27,6 +27,7 @@ Labels: **Verified** (observed or tested, with evidence) · **Inferred**
 - `Set-VMKeyProtector -NewLocalKeyProtector` ties each VM's vTPM to this host's local guardian; the VMs won't start on another host without exporting that guardian. **Inferred** (documented Hyper-V behaviour); worth a README note.
 - Dead code left from 1.1.0: `osList` and the `"Linux"` Secure Boot template branch. **Verified** (reading; CHANGELOG 1.1.0 removed the Linux VM).
 - `Get-VM -VMName` in the `Catch` (line 196) lacks `-ErrorAction SilentlyContinue`, so it writes an error when the VM was never created. **Verified** (reading).
+- **Hidden OZOFiles dependency:** the script calls `Test-OZOPath`, but its `#Requires` names only OZO; it works only because OZOFiles autoloads. **Verified** (Pshelly, found during the OZO-Lab-Create-VMs merge; moved here 2026-12-05). The repo is frozen (OZO-Lab-Create-VMs D12), so this is recorded, not fixed.
 
 ## Developed expertise
 
