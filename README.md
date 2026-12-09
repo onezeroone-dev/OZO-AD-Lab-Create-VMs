@@ -1,5 +1,8 @@
 # OZO AD Lab Create VMs
 
+> [!WARNING]
+> **Deprecated.** This script is replaced by [OZO-Lab-Create-VMs](https://github.com/onezeroone-dev/OZO-Lab-Create-VMs) , which creates the VMs for both the AD lab (`-AD`) and the Linux lab (`-Linux`); see that repository for installation. `ozo-ad-lab-create-vms` 1.1.0 stays on the PowerShell Gallery as it is, but it won't be updated, and this repository is archived.
+
 ## Description
 This interactive script automates [part](https://onezeroone.dev/active-directory-lab-part-iii-create-the-virtual-machines/) of a One Zero One [series](https://onezeroone.dev/active-directory-lab-part-i-introduction/) that illustrates how to automate the process of deploying an AD Lab. It creates the required Hyper-V virtual machines. If a virtual machine already exists, it is skipped.
 
